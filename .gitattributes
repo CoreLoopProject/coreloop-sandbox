@@ -1,11 +1,11 @@
-# Unreal Engine assets & maps (LFS + Lockowanie)
-*.uasset filter=lfs diff=lfs merge=lfs -text lockable
-*.umap filter=lfs diff=lfs merge=lfs -text lockable
+# Unreal Engine assets & maps (LFS)
+*.uasset filter=lfs diff=lfs merge=lfs -text 
+*.umap filter=lfs diff=lfs merge=lfs -text 
 
 # Raw source assets
-*.fbx filter=lfs diff=lfs merge=lfs -text lockable
-*.obj filter=lfs diff=lfs merge=lfs -text lockable
-*.psd filter=lfs diff=lfs merge=lfs -text lockable
+*.fbx filter=lfs diff=lfs merge=lfs -text 
+*.obj filter=lfs diff=lfs merge=lfs -text 
+*.psd filter=lfs diff=lfs merge=lfs -text 
 *.png filter=lfs diff=lfs merge=lfs -text
 *.jpg filter=lfs diff=lfs merge=lfs -text
 *.tga filter=lfs diff=lfs merge=lfs -text
